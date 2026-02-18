@@ -4177,7 +4177,7 @@ public class AssemblerRecipes implements Runnable {
 
         GTValues.RA.stdBuilder()
                 .itemInputs(
-                        GTOreDictUnificator.get(OrePrefixes.plate, Materials.SiliconSG, 1),
+                        GTOreDictUnificator.get(OrePrefixes.foil, Materials.Gallium, 1),
                         GTOreDictUnificator.get(OrePrefixes.wireFine, Materials.Tin, 8))
                 .circuit(2).itemOutputs(ItemList.Circuit_Parts_Transistor.get(6L))
                 .fluidInputs(Materials.Polyethylene.getMolten(144L)).duration(16 * SECONDS).eut(TierEU.RECIPE_LV)
@@ -4227,7 +4227,7 @@ public class AssemblerRecipes implements Runnable {
 
         GTValues.RA.stdBuilder()
                 .itemInputs(
-                        GTOreDictUnificator.get(OrePrefixes.foil, Materials.Gallium, 1),
+                        GTOreDictUnificator.get(OrePrefixes.foil, Materials.SiliconSG, 1),
                         GTOreDictUnificator.get(OrePrefixes.wireFine, Materials.AnnealedCopper, 8))
                 .circuit(3).itemOutputs(ItemList.Circuit_Parts_TransistorSMD.get(16L))
                 .fluidInputs(Materials.Polyethylene.getMolten(288L)).duration(8 * SECONDS).eut(TierEU.RECIPE_HV)
@@ -4235,7 +4235,7 @@ public class AssemblerRecipes implements Runnable {
 
         GTValues.RA.stdBuilder()
                 .itemInputs(
-                        GTOreDictUnificator.get(OrePrefixes.foil, Materials.Gallium, 1),
+                        GTOreDictUnificator.get(OrePrefixes.foil, Materials.SiliconSG, 1),
                         GTOreDictUnificator.get(OrePrefixes.wireFine, Materials.Tantalum, 8))
                 .circuit(3).itemOutputs(ItemList.Circuit_Parts_TransistorSMD.get(32L))
                 .fluidInputs(Materials.Polyethylene.getMolten(288L)).duration(8 * SECONDS).eut(TierEU.RECIPE_HV)
